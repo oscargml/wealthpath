@@ -29,12 +29,11 @@
 </script>
 <meta charset="UTF-8">
 <meta name="google-site-verification" content="S3TJp5OcNO1_IcflO0zqjELpP8aPwjWNqXOnmLG7QG4" />
-<meta name="google-site-verification" content="YOUR_GSC_CODE" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WealthPath – Interactive Compound Interest & Capital Growth Calculator</title>
 <meta name="description" content="Calculate compound interest, project investment portfolio growth, plan retirement accounts, and evaluate long-term market asset returns versus cash savings.">
 <meta name="keywords" content="compound interest calculator, high yield savings account calculator, index fund investment calculator, fire retirement planner, capital growth simulation, inflation purchasing power tracker">
-<link rel="canonical" href="https://wealthpath-production.up.railway.app/" />
+<link rel="canonical" href="https://wealthpath-bay.vercel.app/" />
 <meta property="og:title" content="WealthPath – High-Yield Investment & Capital Growth Simulator">
 <meta property="og:description" content="Free tool to model index fund returns, compound interest, high-yield savings allocations, and retirement timelines.">
 <meta property="og:type" content="website">
@@ -119,7 +118,7 @@ header{position:sticky;top:0;z-index:500;background:rgba(247,244,239,.96);backdr
 .btn-primary{background:var(--navy);color:#fff;border-color:var(--navy)}
 .btn-primary:hover{background:var(--navy2)}
 .tog-row{display:flex;gap:.3rem;flex-wrap:wrap;margin-top:.3rem}
-.tog{font-family:'Space Mono',monospace;font-size:.58rem;padding slide-thumb;.25rem .55rem;border:1px solid var(--border2);background:var(--s2);color:var(--text2);border-radius:2px;cursor:pointer;transition:all .15s}
+.tog{font-family:'Space Mono',monospace;font-size:.58rem;padding:.25rem .55rem;border:1px solid var(--border2);background:var(--s2);color:var(--text2);border-radius:2px;cursor:pointer;transition:all .15s}
 .tog:hover{border-color:var(--navy);color:var(--navy)}
 .tog.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 
@@ -132,7 +131,7 @@ header{position:sticky;top:0;z-index:500;background:rgba(247,244,239,.96);backdr
 .res-val.gold{color:var(--gold2)}
 .res-sub{font-family:'Space Mono',monospace;font-size:.55rem;color:rgba(255,255,255,.4);margin-top:.18rem}
 .chart-wrap{width:100%;height:200px;position:relative;margin:.85rem 0}
-.bd-toggle{font-family:'Space Mono',monospace;font-size slide-thumb;.58rem;color:rgba(255,255,255,.45);cursor:pointer;text-decoration:underline;margin-bottom slide-thumb;.5rem;display slide-thumb;inline-block}
+.bd-toggle{font-family:'Space Mono',monospace;font-size:.58rem;color:rgba(255,255,255,.45);cursor:pointer;text-decoration:underline;margin-bottom:.5rem;display:inline-block}
 .bd-table{width:100%;border-collapse:collapse;font-family:'Space Mono',monospace;font-size:.58rem;display:none}
 .bd-table.show{display:table}
 .bd-table th{color:rgba(255,255,255,.4);padding:.3rem .45rem;text-align:right;font-weight:400;border-bottom:1px solid rgba(255,255,255,.1)}
@@ -149,7 +148,7 @@ header{position:sticky;top:0;z-index:500;background:rgba(247,244,239,.96);backdr
 .content-section ul{font-size:.9rem;color:var(--text2);line-height:1.8;padding-left:1.25rem;margin-bottom:.85rem}
 .content-section li{margin-bottom:.35rem}
 .content-section .lead{font-size:.95rem;color:var(--text3);margin-bottom:1.5rem}
-.articles-grid{display:grid;grid-template-columns slide-thumb;1fr;gap:1.5rem;margin:1.5rem 0}
+.articles-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;margin:1.5rem 0}
 @media(min-width:768px){.articles-grid{grid-template-columns:1fr 1fr}}
 .article-card{background:var(--s1);border:1px solid var(--border);border-radius:8px;padding:1.5rem}
 .article-card h3{font-size:1.15rem;color:var(--navy);margin-bottom:.6rem;line-height:1.3;margin-top:0}
@@ -166,7 +165,7 @@ footer a{color:rgba(255,255,255,.4);text-decoration:none}
 .footer-links{display:flex;gap:1.25rem;justify-content:center;margin-bottom:1rem;flex-wrap:wrap}
 .footer-disc{margin-top:1.25rem;font-size:.55rem;color:rgba(255,255,255,.3);max-width:700px;margin-left:auto;margin-right:auto;line-height:1.7}
 
-@media(max-width slide-thumb;900px){
+@media(max-width:900px){
   .nav{display:none}.nav-mob{display:block}
   .hero-inner{grid-template-columns:1fr}.hero-badge{display:none}
   .nav.open{display:flex;flex-direction:column;position:absolute;top:56px;left:0;right:0;background:var(--s1);border-bottom:1px solid var(--border);padding:.7rem;gap:.3rem;z-index:501}
